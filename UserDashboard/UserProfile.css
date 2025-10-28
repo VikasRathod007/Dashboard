@@ -1,0 +1,488 @@
+/* Layout */
+.dashboard-container {
+  display: flex;
+  font-family: 'Arial', sans-serif;
+  margin: 20px;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+/* Active and hover styling */
+.sidebar ul li:hover,
+.sidebar ul li.active {
+  background-color: #444;
+  font-weight: bold;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Dashboard Summary / Metrics Cards */
+.dashboard-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-stats {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+}
+
+.card h2 {
+  margin-top: 10px;
+  font-size: 2rem;
+  color: #007bff;
+}
+
+.card p {
+  font-size: 1.1rem;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.order-table th,
+.order-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.order-table th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.order-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Track Button Styling */
+.track-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.track-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Order Detail Popup Styling */
+.order-detail-popup {
+  background-color: #fff;
+  margin: auto;
+  margin-top: 5%;
+  color: #333;
+  border-radius: 8px;
+  padding: 30px;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 60%;
+  max-width: 500px;
+}
+
+/* Close Button Styling */
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+  border: none;
+  background: none;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.close-btn:hover {
+  color: red;
+}
+
+/* Heading for Order Details */
+.order-detail-popup h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.order-detail-popup p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+/* Tracking Form Styling */
+.tracking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tracking-form input {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tracking-form input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.track-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.track-btn:hover {
+  background-color: #218838;
+}
+
+/* Tracking Details Message */
+.tracking-details {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Address Section */
+.address-section {
+  margin-top: 20px;
+}
+
+.address-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+/* Address Box Styling */
+.address-box {
+  width: 48%;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.address-box h3 {
+  margin-bottom: 15px;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* Edit and Save Button Styling */
+.edit-btn, .save-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+}
+
+.edit-btn:hover, .save-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Form Inputs */
+.address-box input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+/* Focused Inputs */
+.address-box input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Password Change Popup Styling */
+.password-change-popup {
+  background-color: #fff;
+  color: #333;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 400px;
+}
+
+.password-change-popup input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.password-change-popup button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.password-change-popup button:hover {
+  background-color: #0056b3;
+}
+
+/* Layout for Account Details Section */
+.account-details-section {
+  margin-top: 20px;
+}
+
+/* Save and Edit Account Details Button */
+.save-btn, .change-password-btn {
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.save-btn:hover, .change-password-btn:hover {
+  background-color: #0056b3;
+}
+
+.edit-btn {
+  background-color: #28a745;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #218838;
+}
+
+.change-password-btn {
+  background-color: #FF5722;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.change-password-btn:hover {
+  background-color: #e64a19;
+}
+
+/* Styling for Account Details Form */
+.account-details-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.account-details-section form input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+.account-details-section form input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Dashboard Details for User Profile */
+.dashboard-intro {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.dashboard-summary h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.dashboard-summary .card {
+  padding: 15px;
+}
+
+.dashboard-summary .card h2 {
+  font-size: 1.8rem;
+}
+
+/* Additional helpers for new layout */
+.user-profile-page {
+  background: #F5F5F7; /* requested full width background */
+  /* min-height: 80vh; reduce empty space under sections */
+  padding-bottom: 30px;
+}
+
+/* force full-bleed background while keeping content centered */
+.user-profile-page {
+  width: 100%;
+  left: 0;
+  right: 0;
+}
+.user-profile-page > .container {
+  max-width: 1600px; /* increased global container width so main content cards can expand */
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* Keep smaller viewports constrained */
+@media (max-width: 1024px) {
+  .user-profile-page > .container { max-width: 1000px; }
+}
+
+.left-column .sticky {
+  position: sticky;
+}
+
+/* Sidebar active/hover colors per spec */
+.left-column button {
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.left-column button:hover {
+  background: rgba(107,83,204,0.06);
+}
+.left-column button[aria-pressed="true"], .left-column button.active, .left-column .bg-\#6B538C {
+  background: #6B538C !important;
+  color: #fff !important;
+}
+
+/* Customer details bar (Hello, Name) */
+.customer-details-bar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 22px 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+}
+
+.customer-left-column .h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1f2937; /* slate-800 */
+}
+
+.customer-name {
+  color: #6B538C; /* purple accent from design */
+  padding-left: 6px;
+}
+
+.customer-right-column {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.right-column-inner {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* .box-column removed — stat box no longer used in CustomerDetailBar */
+
+@media (max-width: 767px) {
+  .customer-details-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .customer-left-column .h2 {
+    font-size: 22px;
+  }
+}
+
+/* Primary CTA color: start shopping and add address */
+.button--primary, .btn-primary {
+  background: #822DE4;
+  color: #fff;
+  border-radius: 9999px;
+}
+.button--primary:hover, .btn-primary:hover {
+  background: #6a1bd1;
+}
+
+/* Support tab tweaks */
+.support-tab { right: 16px; top: 180px; }
+.support-tab a { text-decoration: none; }
+
+/* Make sure content container spans full width background */
+.container { max-width: 1180px; }
+
+@media (max-width: 767px) {
+  .left-column { width: 100% !important; }
+}
+
